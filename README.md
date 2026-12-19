@@ -3,7 +3,7 @@
 A post-election, city-council-centric redesign of Corey's site, parked on
 GitHub Pages for review only:
 
-**Preview: https://hirammcknoxt.github.io/coreyspangler/**
+**Preview: https://thestoicopposition.github.io/coreyspangler/**
 
 The coreyspangler.org domain is NOT pointed at this build. The live Wix
 site remains live until Corey approves a switch. Nothing here touches
